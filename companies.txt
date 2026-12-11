@@ -1,0 +1,120 @@
+# Format: <source>:<slug>
+# Sources: greenhouse, lever, ashby
+# All entries probed live and confirmed HTTP 200.
+# Federal-adjacent (kept for JD-level filtering, not pre-dropped):
+#   vanta, securityscorecard, cribl, fastly
+# Curl-hostile (excluded — Workday or custom React):
+#   bitsight, procore, anecdotes, cloudbees, detectify, gladly,
+#   jupiterone, pangea, quizlet, swimlane, vicarius
+
+# --- Greenhouse (36) ---
+greenhouse:algolia
+greenhouse:atbay
+greenhouse:automox
+greenhouse:bitwarden
+greenhouse:blumira
+greenhouse:checkr
+greenhouse:coalition
+greenhouse:cobaltio
+greenhouse:cribl
+greenhouse:customerio
+greenhouse:dbtlabsinc
+greenhouse:dialpad
+greenhouse:expel
+greenhouse:fastly
+greenhouse:fivetran
+greenhouse:gomotive
+greenhouse:grafanalabs
+greenhouse:honeycomb
+greenhouse:huntress
+greenhouse:iterable
+greenhouse:klaviyo
+greenhouse:lattice
+greenhouse:mercury
+greenhouse:mixpanel
+greenhouse:pantherlabs
+greenhouse:pendo
+greenhouse:postman
+greenhouse:runzero
+greenhouse:samsara
+greenhouse:securityscorecard
+greenhouse:sourcegraph91
+greenhouse:tailscale
+greenhouse:thoropass
+greenhouse:tines
+greenhouse:udacity
+greenhouse:zoominfo
+
+# --- Lever (5) ---
+lever:aircall
+lever:fireworkhq
+lever:neon
+lever:pushsecurity
+lever:wealthfront
+
+# --- Ashby (16) ---
+ashby:Mapbox
+ashby:crunchbase
+ashby:doppler
+ashby:drata
+ashby:materialsecurity
+ashby:montecarlodata
+ashby:neon
+ashby:patreon
+ashby:posthog
+ashby:retool
+ashby:semgrep
+ashby:sentry
+ashby:sublime-security
+ashby:supabase
+ashby:vanta
+ashby:workos
+
+# === Industry expansion ===
+# Gambling / iGaming
+greenhouse:underdogfantasy
+greenhouse:prizepicks
+greenhouse:penninteractive
+greenhouse:geniussports
+greenhouse:fanaticscollectibles
+lever:betr
+
+# Insurtech
+greenhouse:ethoslife
+greenhouse:pieinsurance
+greenhouse:root
+ashby:newfront
+
+# Cannabis
+greenhouse:leaflink
+ashby:flowhub
+ashby:jane
+
+# HR / payroll / EOR
+greenhouse:gusto
+greenhouse:justworks
+greenhouse:remotecom
+ashby:oyster
+
+# Proptech
+greenhouse:doma
+greenhouse:knock
+greenhouse:vts
+lever:latch
+
+# Healthtech (commercial)
+greenhouse:headway
+greenhouse:mavenclinic
+greenhouse:modernhealth
+ashby:cedar
+lever:lyrahealth
+
+# Logistics
+greenhouse:project44
+greenhouse:bringg
+
+# Edtech
+greenhouse:learneo
+greenhouse:masterclass
+greenhouse:outschool
+lever:skillshare
